@@ -67,6 +67,7 @@ Tools for checking and validating SPF, DKIM, DMARC, and DNS configuration.
 - [NeverBounce](https://neverbounce.com/) — Real-time email verification API.
 - [Reoon Email Verifier](https://www.reoon.com/) — Bulk email verification with high accuracy.
 - [Bouncer](https://www.usebouncer.com/) — Email verification with toxicity checks.
+- [MAILALO Clean](https://mailalo.com/docs/clean) — Review an uploaded email list and download the validation results. Usage-based pricing.
 
 ## Spam Score Testing
 
