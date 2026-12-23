@@ -68,6 +68,8 @@ Tools for checking and validating SPF, DKIM, DMARC, and DNS configuration.
 - [Reoon Email Verifier](https://www.reoon.com/) — Bulk email verification with high accuracy.
 - [Bouncer](https://www.usebouncer.com/) — Email verification with toxicity checks.
 
+- [EmailValidly](https://www.emailvalidly.com/) — Check individual addresses or CSV lists and separate risky and unknown results from invalid addresses.
+
 ## Spam Score Testing
 
 - [Mail-Tester](https://www.mail-tester.com/) — Spam score from 1-10 with detailed breakdown. 3 free tests/day.
