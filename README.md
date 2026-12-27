@@ -103,6 +103,7 @@ Tools that let AI agents (Claude, Cursor, Windsurf) interact with email delivera
 
 - [Email Authentication Explained](https://postmarkapp.com/guides/email-authentication-spf-dkim-dmarc) — Postmark's comprehensive guide to SPF, DKIM, and DMARC.
 - [Deliverability Guide by Mailtrap](https://mailtrap.io/blog/email-deliverability/) — Comprehensive deliverability overview.
+- [Outbound Email Pre-Flight Checklist](https://lucifer9150-cyber.github.io/outbound-email-preflight-checklist/) — Free pre-send checklist covering CSV hygiene, RFC 7505 Null MX, SPF/DMARC checks, and self-hosted n8n dry-run outbound guardrails.
 
 ## RFCs & Standards
 
