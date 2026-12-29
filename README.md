@@ -94,6 +94,7 @@ Tools that let AI agents (Claude, Cursor, Windsurf) interact with email delivera
 
 ### Articles
 
+- [UtterVerify verification study](https://utterverify.com/research/email-verification-tests/#control) — Compares 23 previously bounced addresses with scan outcomes and includes downloadable aggregate counts.
 - [Google Bulk Sender Guidelines](https://support.google.com/a/answer/81126) — Google's official requirements for bulk senders (updated 2024).
 - [Yahoo Sender Requirements](https://senders.yahooinc.com/best-practices/) — Yahoo/AOL sender authentication requirements.
 - [RFC 7489 — DMARC](https://datatracker.ietf.org/doc/html/rfc7489) — The DMARC specification.
